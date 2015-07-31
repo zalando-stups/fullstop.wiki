@@ -7,15 +7,15 @@ We use Maven as the Build-Tool. It's there for a long time and we don't do any f
 
 ... we have structured the project in a way that it is possible to modules to be developed in it's own lifecycle and group them some way.
 
-#### fullstop-parent-poms
+#### fullstop-parent-poms [source](https://github.com/zalando-stups/fullstop/tree/master/fullstop-parent-poms)
 
 Parent-poms used by plugins or non-plugin modules can be found here. Most configuration for release and build of modules is defined in these parent-poms.
 
-#### fullstop-apis
+#### fullstop-apis [source](https://github.com/zalando-stups/fullstop/tree/master/fullstop-apis)
 
 We put every api-module (fullstop-plugin-api, fullstop-violation-api) into the 'fulstop-apis'-folder. We hope that these modules do not change so often ;-)
 
-#### fullstop-core
+#### fullstop-core [source](https://github.com/zalando-stups/fullstop/tree/master/fullstop-core)
 
 Is a maven multi-module-project with components absolutely necessary to run a fullstop-application.
 
