@@ -23,28 +23,32 @@ We put every api-module (fullstop-plugin-api, fullstop-violation-api) into the '
 Is a maven multi-module-project with components absolutely necessary to run a fullstop-application.
 
 #### fullstop-aws-support
+[source](https://github.com/zalando-stups/fullstop/tree/master/fullstop-aws-support)
 
 Contains some distinct tiny modules with services needed by most of the plugins that we build for our usecases. Maybe these modules are interesting for others too.
 
 Every module has it's own lifecycle and can/should be released independently.
 
 #### fullstop-plugins
+[source](https://github.com/zalando-stups/fullstop/tree/master/fullstop-plugins)
 
 All plugins for our needs can be found here. At current time this is multi-module-project but this will change in the near future. Plugins will then also have it own lifecycle.
 
 #### fullstop-violation
+[source](https://github.com/zalando-stups/fullstop/tree/master/fullstop-violation)
 
 Modules that can handle 'Violation's can be found here. Maybe you want to persist violations in DB.
 
 But you are free to handle that in your own way.
 
 #### fullstop-web
+[source](https://github.com/zalando-stups/fullstop/tree/master/fullstop-web)
 
 Controllers to handle requests (api, re-processing of events, ..) can be found here. This is currently work in progress and has to be splitted into more modules to give users more choices.
 
 #### fullstop-testing
+[source](https://github.com/zalando-stups/fullstop/tree/master/fullstop-testing)
 
 Support for testing plugins is implemented in these modules. There are also some samples on how to run 'fullstop' locally without processing any events from aws to make sure that at least a startup is possible (quick dependency test). ;-)
-
 
 
