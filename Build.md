@@ -5,7 +5,7 @@ We use Maven as the Build-Tool. It's there for a long time and we don't do any f
 
 ### But ...
 
-... we have structured the project in a way that it is possible to modules to be developed in it's own lifecycle.
+... we have structured the project in a way that it is possible to modules to be developed in it's own lifecycle and group them some way.
 
 #### fullstop-parent-poms
 
