@@ -2,6 +2,18 @@
 
 For the release process we use the `maven-release-plugin`.
 
+### Prepare your settings.xml
+
+Put the following into your settings.xml:
+
+```
+<server>
+    <id>ossrh</id>
+    <username>ossrh_username</username>
+    <password>ossrh_password</password>
+</server>
+```
+
 ### Be up to date
 
 Make sure you have committed/pushed your last changes, no untracked files and your workspace is clean `git status`.
